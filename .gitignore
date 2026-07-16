@@ -1,0 +1,17 @@
+ 
+# Entorno virtual
+venv/
+env/
+ENV/
+.venv/
+
+# Base de datos local (SQLite)
+db.sqlite3
+
+# Archivos temporales de Python y Django
+**/__pycache__/
+*.pyc
+
+# Archivos de configuración de editores
+.vscode/
+.idea/
